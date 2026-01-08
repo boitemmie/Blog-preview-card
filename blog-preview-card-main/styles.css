@@ -1,0 +1,85 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Figtree, sans-serif;
+}
+
+/* layout */
+
+body {
+    width: 100%;
+   min-height: 100vh;
+    background-color: hsl(47, 88%, 63%);
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 16px;
+}
+
+article {
+    width: 100%;
+    max-width: 375px;
+    background-color: hsl(0, 0%, 100%);
+    padding: 1.25em;
+    border-radius: 20px;
+    border: 2px solid black;
+    box-shadow: 5px 5px black;
+
+
+}
+
+article > img {
+    border-radius: 10px;
+}
+
+.profile {
+    width: auto;
+    gap: 0.75em;
+    display: flex;
+    align-items: center;
+    margin: 1em 0;
+}
+
+.profile img {
+    width: 32px;
+    height: 32px;
+}
+
+.profile p {
+    margin-bottom: 0;
+}
+/* typography */
+
+.badge {
+    margin: .8em 0;
+    font-size: 1rem;
+    background-color: hsl(47, 88%, 63%);
+    display: inline-block;
+    text-align: center;
+    padding: .4em .6em;
+    border-radius: 5px;
+    font-weight: 800;
+}
+
+p{
+    font-size: .8rem;
+    font-weight: 700;
+    margin-bottom: .4em;
+}
+
+h1 {
+    margin: .8em 0;
+    font-size: 1.35rem;
+    border-radius: 5px;
+    font-weight: 800;
+}
+
+.texts {
+    font-size: 1rem;
+    font-weight: lighter;
+    color: hsl(0, 0%, 42%);
+    line-height: 25px;
+    margin-bottom: 0;
+}
